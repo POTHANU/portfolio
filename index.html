@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SP Automations | Premium Animated Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Preloader with SVG Drawing -->
+    <div class="preloader">
+        <svg class="preloader-svg" width="100" height="100" viewBox="0 0 100 100" fill="none">
+            <path class="svg-path" d="M10,50 L50,10 L90,50 L50,90 Z M50,10 L50,90 M10,50 L90,50" stroke="#F472B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h1 class="loader-text">SP Automations</h1>
+    </div>
+
+    <!-- WebGL Canvas for 3D Elements -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Interactive Cursor & Particles -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="logo-svg">
+                <path d="M12 2L2 12L12 22L22 12Z" stroke="#A78BFA" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            SP <span>AUTO</span>MATIONS
+        </div>
+        <ul class="nav-links">
+            <li><a href="#services" class="magnetic">Services</a></li>
+            <li><a href="#portfolio" class="magnetic">Portfolio</a></li>
+            <li><a href="#process" class="magnetic">Process</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary magnetic">Let's Talk <span class="arrow">↗</span></a>
+    </nav>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <!-- Hero Section -->
+            <section class="hero" id="home">
+                <div class="hero-content">
+                    <div class="subtitle animate-start">Elevating Digital Experiences</div>
+                    <h1 class="split-text">Automate with <br><span class="pastel-gradient-text">Elegance</span></h1>
+                    <p class="hero-desc animate-start">Intelligent systems. Beautiful animations. We build the future of AI and Web interfaces.</p>
+                    <div class="hero-btns animate-start">
+                        <a href="#process" class="btn btn-primary magnetic glow-hover">See How It Works</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section with Hover + SVG Draw -->
+            <section id="services" class="services">
+                <div class="section-header">
+                    <h2 class="split-text-scroll">Premium Services</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card glass-3d magnetic-card">
+                        <div class="service-icon pastel-bg-blue">
+                            <svg class="draw-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5d8bf4" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                        </div>
+                        <h3>Web Design</h3>
+                        <p>Immersive, highly animated 3D websites.</p>
+                    </div>
+
+                    <div class="service-card glass-3d magnetic-card">
+                        <div class="service-icon pastel-bg-pink">
+                            <svg class="draw-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f472b6" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path></svg>
+                        </div>
+                        <h3>AI Voice Agents</h3>
+                        <p>Conversational models that feel surprisingly human.</p>
+                    </div>
+
+                    <div class="service-card glass-3d magnetic-card">
+                        <div class="service-icon pastel-bg-purple">
+                            <svg class="draw-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        </div>
+                        <h3>WhatsApp AI</h3>
+                        <p>Intelligent text flows that convert leads autonomously.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PINNED HORIZONTAL SCROLL -->
+            <section id="portfolio" class="horizontal-pin-section">
+                <div class="horizontal-container">
+                    <div class="h-slide title-slide">
+                        <h2 class="split-text-scroll">Selected Works</h2>
+                        <p>Scroll to explore</p>
+                    </div>
+                    
+                    <div class="h-slide project-slide item-skew">
+                        <div class="portfolio-image-wrapper">
+                            <div class="reveal-mask"></div>
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Web Development" class="portfolio-img parallax-img">
+                        </div>
+                        <div class="portfolio-info split-text-scroll">
+                            <h3>Fintech UI</h3>
+                            <a href="#" class="view-btn magnetic">View Case Study ↗</a>
+                        </div>
+                    </div>
+
+                    <div class="h-slide project-slide item-skew">
+                        <div class="portfolio-image-wrapper">
+                            <div class="reveal-mask"></div>
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" alt="AI Settings" class="portfolio-img parallax-img">
+                        </div>
+                        <div class="portfolio-info split-text-scroll">
+                            <h3>Neural Desk Bot</h3>
+                            <a href="#" class="view-btn magnetic">View Case Study ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PINNED VERTICAL SCRUB -->
+            <section id="process" class="pinned-process">
+                <div class="process-left">
+                    <h2 class="split-text-scroll">Our Workflow</h2>
+                    <p class="para-anim">We stay right here while the steps unfold.</p>
+                </div>
+                <div class="process-right">
+                    <div class="pin-card c-1">
+                        <div class="step-num pastel-blue-text">01</div>
+                        <h4>Design & Ideation</h4>
+                    </div>
+                    <div class="pin-card c-2">
+                        <div class="step-num pastel-purple-text">02</div>
+                        <h4>GSAP Implementation</h4>
+                    </div>
+                    <div class="pin-card c-3">
+                        <div class="step-num pastel-pink-text">03</div>
+                        <h4>Deployment</h4>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Call to action -->
+            <section id="contact" class="cta">
+                <div class="glass-container text-center">
+                    <h2 class="split-text-scroll">Ready for the Future?</h2>
+                    <a href="https://wa.me/918106921159" target="_blank" class="btn btn-primary magnetic mt-4">Start a Conversation ↗</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
